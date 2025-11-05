@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS PARTICIPANTS (
+    username TEXT NOT NULL UNIQUE,
+    password TEXT NOT NULL,
+    firstName TEXT NOT NULL,
+    lastName TEXT NOT NULL,
+    email TEXT NOT NULL UNIQUE,
+    address TEXT NOT NULL,
+    landmark TEXT,
+    pincode TEXT NOT NULL,
+    phone TEXT NOT NULL
+);
